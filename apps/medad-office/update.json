@@ -1,9 +1,9 @@
 {
-  "version_code": 2005,
-  "version_name": "0.5.0",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.0/medad-office-0.5.0-arm64.apk",
-  "sha256": "a141066cb059b60fd8c2999714b59652b569cf28a69b199157bc2245b6597f74",
+  "version_code": 2006,
+  "version_name": "0.5.1",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.1/medad-office-0.5.1-arm64.apk",
+  "sha256": "2b361bc5a10dfbccd33fba2ff038d2ed8c51dee5d0838ddfdff916595f76ccdd",
   "size_bytes": 29450358,
   "min_sdk": 24,
-  "notes_ar": "نسخة موقّعة بمفتاح المكتب: النماذج والعقود بتنسيق الخط، المواعيد الحتمية، النسخ الاحتياطي المشفّر، وكروت القضايا الغنية."
+  "notes_ar": "نسخة موقّعة بمفتاح المكتب: النماذج والعقود بتنسيق الخط، المواعيد الحتمية بفلاتر، النسخ الاحتياطي المشفّر، كروت القضايا الغنية، وبحث في النماذج."
 }
