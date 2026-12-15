@@ -1,9 +1,9 @@
 {
-  "version_code": 2013,
-  "version_name": "0.8.0",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.8.0/medad-office-0.8.0-universal.apk",
-  "sha256": "c616d2c744ac50b65259d59de7b687496fc366eb2924b01023f14f3467f605d4",
-  "size_bytes": 90456851,
+  "version_code": 2014,
+  "version_name": "0.8.1",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.8.1/medad-office-0.8.1-universal.apk",
+  "sha256": "e43b5a395a1a6028850d0312e5e03960ce6e34ac601abee37f88c286179d21d4",
+  "size_bytes": 90489867,
   "min_sdk": 24,
-  "notes_ar": "مراجعة قانونية كاملة لحاسبة المواعيد (استئناف المستعجل ١٥ يومًا، ميعاد المسافة م ١٦، الموطن في الخارج م ١٧، النقض ٦٠)، وعطلات ٢٠٢٦ مطابقة لصفحة رئاسة الجمهورية، وتحذير قبل مسح البيانات عند ١٠ محاولات، وتأكيد قبل أي مشاركة خارج التطبيق، وشاشة «قبل ما تبدأ»، والمساعد بموديل gemini-3.5-flash-lite مع تبديل تلقائي لو الموديل مش متاح."
+  "notes_ar": "المساعد بقى يجاوب بالمدة الموثّقة قبل ما يحوّل للحاسبة (استئناف ٤٠ يومًا م ٢٢٧/١ و١٥ مستعجل، نقض ٦٠ م ٣٤، معارضة ١٥ م ٣٨٨، مواعيد المسافة م ١٦/١٧)، وإعادة محاولة تلقائية عند 503، وإصلاح عنوان شاشة القضية وكارت المواعيد في الرئيسية."
 }
