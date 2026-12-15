@@ -1,9 +1,9 @@
 {
-  "version_code": 2009,
-  "version_name": "0.5.4",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.4/medad-office-0.5.4-universal.apk",
-  "sha256": "c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90",
-  "size_bytes": 84388237,
+  "version_code": 2010,
+  "version_name": "0.5.5",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.5/medad-office-0.5.5-universal.apk",
+  "sha256": "3c151eb155870aa894eceefed745835f96a141d344db9cd84d715f82c1bdba5d",
+  "size_bytes": 89832923,
   "min_sdk": 24,
-  "notes_ar": "القضايا بالبحث والفلاتر والخصم، مسار الإجراءات، أجندة الجلسات بالتقويم الشهري، وتذكيرات الجلسات."
+  "notes_ar": "إصلاحات: استعادة النسخة الاحتياطية على جهاز تاني، منع التصدير قبل تسجيل اسم المكتب، تنبيهات بتصحى بعد ريستارت الموبايل، وأرقام غربية في كل الشاشات."
 }

@@ -2,21 +2,28 @@
   "app": "medad-office",
   "name": "MEDAD Office",
   "name_ar": "مِداد أوفيس",
-  "version": "0.5.4",
-  "tag": "medad-office-v0.5.4",
-  "released_at": "2026-12-15T09:30:50Z",
+  "version": "0.5.5",
+  "tag": "medad-office-v0.5.5",
+  "released_at": "2026-12-15T10:15:54Z",
   "package": "com.medad.office",
   "min_sdk": 24,
   "channel": "release",
   "apk": {
-    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.4/medad-office-0.5.4-universal.apk",
-    "file": "medad-office-0.5.4-universal.apk",
-    "size": 84388237,
-    "size_label": "80.5 MB",
-    "sha256": "c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90"
+    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.5/medad-office-0.5.5-universal.apk",
+    "file": "medad-office-0.5.5-universal.apk",
+    "size": 89832923,
+    "size_label": "85.7 MB",
+    "sha256": "3c151eb155870aa894eceefed745835f96a141d344db9cd84d715f82c1bdba5d"
   },
-  "notes": "يعمل بالكامل من غير سيرفر: موكلون، قضايا بالبحث والفلاتر والخصم، مسار الإجراءات، أجندة الجلسات بالتقويم الشهري، المواعيد الحتمية (معارضة 15 / استئناف 40 / نقض 60) بتقويم العطلات الرسمية، النماذج والعقود بتصدير PDF وWord، وتذكيرات الجلسات. القاعدة مشفَّرة على الجهاز مع قفل PIN وبصمة. موقَّعة بمفتاح إصدار المكتب.",
+  "notes": "إصلاحات: استعادة النسخة الاحتياطية على جهاز تاني، منع التصدير قبل تسجيل اسم المكتب، تنبيهات بتصحى بعد ريستارت الموبايل، شاشة تحديث ذاتي بتتحقق من البصمة، وأرقام غربية في كل الشاشات.",
   "changelog": [
+    {
+      "version": "0.5.5",
+      "released_at": "2026-12-15T10:15:54Z",
+      "size": 89832923,
+      "sha256": "3c151eb155870aa894eceefed745835f96a141d344db9cd84d715f82c1bdba5d",
+      "notes": "إصلاحات الاستعادة والتصدير والتنبيهات + شاشة تحديث ذاتي + أرقام غربية."
+    },
     {
       "version": "0.5.4",
       "released_at": "2026-12-15T09:30:50Z",
