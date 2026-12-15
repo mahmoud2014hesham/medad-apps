@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MEDAD Office — متجر تطبيقات مِداد</title>
-<meta name="description" content="MEDAD Office 0.2.1 — إدارة مكتب محاماة تعمل من غير إنترنت: موكلون، قضايا، جلسات، مهام ونماذج، مع قاعدة بيانات مشفَّرة على الجهاز. تنزيل مباشر APK مع الحجم وبصمة SHA-256.">
+<meta name="description" content="MEDAD Office 0.5.4 — إدارة مكتب محاماة تعمل من غير إنترنت: موكلون، قضايا، جلسات، مهام ونماذج، مع قاعدة بيانات مشفَّرة على الجهاز. تنزيل مباشر APK مع الحجم وبصمة SHA-256.">
 <meta name="theme-color" content="#321923">
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,28 +43,28 @@
         </div>
       </div>
       <div class="chips">
-        <span class="chip">الإصدار 0.2.1</span>
-        <span class="chip ghost">14 ديسمبر 2026</span>
-        <span class="chip ghost">68.4 ميجابايت</span>
+        <span class="chip" id="v-chip">الإصدار 0.5.4</span>
+        <span class="chip ghost" id="v-date">15 ديسمبر 2026</span>
+        <span class="chip ghost" id="v-size-chip">80.5 ميجابايت</span>
         <span class="chip ghost">أندرويد 6.0 أو أحدث</span>
-        <span class="chip ghost">نسخة تجريبية</span>
+        <span class="chip ghost">موقَّعة بمفتاح المكتب</span>
       </div>
     </section>
 
     <section class="panel download-panel" id="download">
       <div>
-        <a class="btn block" href="https://github.com/mahmoud2014hesham/medad-apps/releases/download/v0.2.1/app-release.apk" download>تنزيل النسخة 0.2.1 (APK)</a>
+        <a class="btn block" id="v-download" href="https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.4/medad-office-0.5.4-universal.apk" download>تنزيل النسخة 0.5.4 (APK)</a>
         <p style="margin-top:10px;font-size:13px;color:var(--ink-3)">الملف بيتم تنزيله مباشرة من صفحة الإصدار، من غير حساب.</p>
       </div>
       <div class="meta">
-        <div><b>اسم الملف:</b> <span dir="ltr">app-release.apk</span></div>
-        <div><b>الحجم:</b> 68.4 ميجابايت — 71,768,546 بايت</div>
-        <div><b>الإصدار:</b> 0.2.1 <span dir="ltr" style="color:var(--ink-3)">v0.2.1-local</span></div>
-        <div><b>تاريخ النشر:</b> 14 ديسمبر 2026</div>
+        <div><b>اسم الملف:</b> <span dir="ltr" id="v-file">medad-office-0.5.4-universal.apk</span></div>
+        <div><b>الحجم:</b> <span id="v-size">80.5 ميجابايت — 84,388,237 بايت</span></div>
+        <div><b>الإصدار:</b> <span id="v-version">0.5.4</span> <span dir="ltr" style="color:var(--ink-3)" id="v-tag">medad-office-v0.5.4</span></div>
+        <div><b>تاريخ النشر:</b> <span id="v-date-2">15 ديسمبر 2026</span></div>
         <div><b>معرّف الحزمة:</b> <span dir="ltr">com.medad.office</span></div>
         <div style="display:block">
           <b>بصمة SHA-256:</b>
-          <span class="hash" id="sha">8bbfc06e5480d093624dd32bd71e2649581feedb7b09e9d8b80377aba15caa04</span>
+          <span class="hash" id="sha">c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90</span>
         </div>
       </div>
     </section>
@@ -72,8 +72,8 @@
     <section class="panel" style="margin-top:16px">
       <h2>عن التطبيق</h2>
       <p>تطبيق إدارة مكتب المحاماة: موكلون، قضايا، جلسات، مهام وملاحظات — كله محفوظ على الجهاز في قاعدة بيانات مشفَّرة، مع قفل PIN وبصمة.</p>
-      <p>مصمَّم يشتغل من غير إنترنت: تقدر تفتح ملفات المكتب وتسجّل الجلسات في أي وقت. المزامنة والنسخ الاحتياطي السحابي بيتفعّلوا لما مفاتيح السحابة تتظبط.</p>
-      <p style="color:var(--ink-3);font-size:13px">النسخة دي تجريبية وموقَّعة بمفتاح debug، مش للنشر على Google Play.</p>
+      <p>مصمَّم يشتغل من غير إنترنت: تقدر تفتح ملفات المكتب وتسجّل الجلسات في أي وقت. النسخ الاحتياطي ملف مشفَّر بكلمة سر تصدّره وتستعيده بنفسك، ومفيش أي بيانات بتطلع من جهازك.</p>
+      <p style="color:var(--ink-3);font-size:13px">التطبيق موقَّع بمفتاح إصدار المكتب، ومش منشور على Google Play لحد دلوقتي — التوزيع من الصفحة دي مباشرة.</p>
     </section>
 
     <section class="panel">
@@ -85,7 +85,7 @@
     <section class="panel">
       <h2>التثبيت على أندرويد</h2>
       <ol class="steps">
-        <li>نزّل ملف <span dir="ltr">app-release.apk</span> من الزر اللي فوق.</li>
+        <li>نزّل ملف <span dir="ltr">medad-office-0.5.4-universal.apk</span> من الزر اللي فوق.</li>
         <li>افتح الملف من إشعار التنزيل أو من مجلد «التنزيلات».</li>
         <li>لو ظهرت رسالة «التثبيت من مصادر غير معروفة»، اسمح للمتصفح أو مدير الملفات بالتثبيت.</li>
         <li>افتح التطبيق، وحدّد PIN للدخول، وابدأ.</li>
@@ -97,9 +97,24 @@
       <ul class="releases">
         <li class="release">
           <div class="release-head">
+            <strong id="v-latest">0.5.4</strong>
+            <time datetime="2026-12-15">15 ديسمبر 2026</time>
+            <span class="chip">الحالية</span>
+          </div>
+          <ul>
+            <li>نسخة universal تناسب كل أجهزة أندرويد.</li>
+            <li>القضايا بالبحث والفلاتر والخصم، ومسار الإجراءات لكل قضية.</li>
+            <li>أجندة الجلسات بالتقويم الشهري وتذكيرات الجلسات.</li>
+            <li>المواعيد الحتمية (معارضة 15 / استئناف 40 / نقض 60) بتقويم العطلات الرسمية.</li>
+            <li>النماذج والعقود بتصدير PDF وWord بترويسة المكتب.</li>
+            <li>قاعدة مشفَّرة على الجهاز، وقفل PIN + بصمة.</li>
+            <li>الحجم: 80.5 ميجابايت.</li>
+          </ul>
+        </li>
+        <li class="release">
+          <div class="release-head">
             <strong>0.2.1</strong>
             <time datetime="2026-12-14">14 ديسمبر 2026</time>
-            <span class="chip">الحالية</span>
           </div>
           <ul>
             <li>نسخة universal تناسب كل أجهزة أندرويد.</li>
@@ -128,12 +143,12 @@
       <p><a href="version.json" style="color:var(--gold-2);font-weight:700" dir="ltr">apps/medad-office/version.json</a></p>
       <pre class="code" aria-label="مثال ملف الإصدار">{
   "app": "medad-office",
-  "version": "0.2.1",
-  "released_at": "2026-12-14T17:32:14Z",
+  "version": "0.5.4",
+  "released_at": "2026-12-15T09:30:50Z",
   "apk": {
-    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/v0.2.1/app-release.apk",
-    "size": 71768546,
-    "sha256": "8bbfc06e5480d093624dd32bd71e2649581feedb7b09e9d8b80377aba15caa04"
+    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.4/medad-office-0.5.4-universal.apk",
+    "size": 84388237,
+    "sha256": "c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90"
   }
 }</pre>
     </section>
@@ -155,5 +170,48 @@
   </div>
 </footer>
 <script src="../../assets/app.js" defer></script>
+
+    <script>
+      // كل الأرقام اللي فوق بتتقرا من version.json — مصدر واحد.
+      // عدّل version.json بس، والصفحة هتتحدّث لوحدها.
+      (async () => {
+        try {
+          const r = await fetch('version.json', { cache: 'no-store' });
+          if (!r.ok) return;
+          const v = await r.json();
+          const apk = v.apk || {};
+          const sizeMb = apk.size ? (apk.size / 1048576).toFixed(1) + ' ميجابايت' : null;
+          const sizeFull = apk.size
+            ? sizeMb + ' — ' + apk.size.toLocaleString('en-US') + ' بايت'
+            : null;
+          const d = v.released_at ? new Date(v.released_at) : null;
+          const dateAr = d
+            ? d.getUTCDate() + ' ' +
+              ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'][d.getUTCMonth()] +
+              ' ' + d.getUTCFullYear()
+            : null;
+          const set = (id, text) => { const el = document.getElementById(id); if (el && text) el.textContent = text; };
+          set('v-chip', v.version ? 'الإصدار ' + v.version : null);
+          set('v-version', v.version);
+          set('v-tag', v.tag);
+          set('v-file', apk.file);
+          set('v-size', sizeFull);
+          set('v-size-chip', sizeMb);
+          set('v-date', dateAr);
+          set('v-date-2', dateAr);
+          set('v-latest', v.version);
+          set('sha', apk.sha256);
+          const dl = document.getElementById('v-download');
+          if (dl && apk.url) {
+            dl.href = apk.url;
+            dl.textContent = 'تنزيل النسخة ' + (v.version || '') + ' (APK)';
+            dl.setAttribute('download', '');
+          }
+          document.title = 'MEDAD Office ' + (v.version || '');
+          const desc = document.querySelector('meta[name="description"]');
+          if (desc && v.version) desc.setAttribute('content', desc.getAttribute('content').replace(/MEDAD Office [0-9.]+/, 'MEDAD Office ' + v.version));
+        } catch (e) { /* الصفحة بتفضل على القيم المكتوبة */ }
+      })();
+    </script>
 </body>
 </html>

@@ -2,21 +2,28 @@
   "app": "medad-office",
   "name": "MEDAD Office",
   "name_ar": "مِداد أوفيس",
-  "version": "0.2.1",
-  "tag": "v0.2.1-local",
-  "released_at": "2026-12-14T17:32:14Z",
+  "version": "0.5.4",
+  "tag": "medad-office-v0.5.4",
+  "released_at": "2026-12-15T09:30:50Z",
   "package": "com.medad.office",
-  "min_sdk": 23,
-  "channel": "trial",
+  "min_sdk": 24,
+  "channel": "release",
   "apk": {
-    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/v0.2.1/app-release.apk",
-    "file": "app-release.apk",
-    "size": 71768546,
-    "size_label": "68.4 MB",
-    "sha256": "8bbfc06e5480d093624dd32bd71e2649581feedb7b09e9d8b80377aba15caa04"
+    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.4/medad-office-0.5.4-universal.apk",
+    "file": "medad-office-0.5.4-universal.apk",
+    "size": 84388237,
+    "size_label": "80.5 MB",
+    "sha256": "c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90"
   },
-  "notes": "نسخة تجريبية تعمل بالكامل بدون سيرفر: موكلون، قضايا، جلسات، مهام وملاحظات، قاعدة SQLCipher مشفَّرة على الجهاز، وقفل PIN + بصمة. التوقيع بمفتاح debug — ليست للنشر على Google Play.",
+  "notes": "يعمل بالكامل من غير سيرفر: موكلون، قضايا بالبحث والفلاتر والخصم، مسار الإجراءات، أجندة الجلسات بالتقويم الشهري، المواعيد الحتمية (معارضة 15 / استئناف 40 / نقض 60) بتقويم العطلات الرسمية، النماذج والعقود بتصدير PDF وWord، وتذكيرات الجلسات. القاعدة مشفَّرة على الجهاز مع قفل PIN وبصمة. موقَّعة بمفتاح إصدار المكتب.",
   "changelog": [
+    {
+      "version": "0.5.4",
+      "released_at": "2026-12-15T09:30:50Z",
+      "size": 84388237,
+      "sha256": "c984f5f75bab5ae2f5863978a1b0857861c512613cb089e062f3178ee0548a90",
+      "notes": "قضايا بالخصم والبحث والفلاتر، مسار الإجراءات، أجندة الجلسات، تصدير Word، تذكيرات الجلسات، وتوقيع بمفتاح إصدار المكتب."
+    },
     {
       "version": "0.2.1",
       "released_at": "2026-12-14T17:32:14Z",
