@@ -1,9 +1,9 @@
 {
-  "version_code": 2014,
-  "version_name": "0.8.1",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.8.1/medad-office-0.8.1-universal.apk",
-  "sha256": "e43b5a395a1a6028850d0312e5e03960ce6e34ac601abee37f88c286179d21d4",
-  "size_bytes": 90489867,
+  "version_code": 2015,
+  "version_name": "0.9.0",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.9.0/medad-office-0.9.0-universal.apk",
+  "sha256": "8189bc175af24301d32272e5d96bf844b4ba655ee3a41d75130782543ab2fb41",
+  "size_bytes": 89818255,
   "min_sdk": 24,
-  "notes_ar": "المساعد بقى يجاوب بالمدة الموثّقة قبل ما يحوّل للحاسبة (استئناف ٤٠ يومًا م ٢٢٧/١ و١٥ مستعجل، نقض ٦٠ م ٣٤، معارضة ١٥ م ٣٨٨، مواعيد المسافة م ١٦/١٧)، وإعادة محاولة تلقائية عند 503، وإصلاح عنوان شاشة القضية وكارت المواعيد في الرئيسية."
+  "notes_ar": "شاشة المديونيات (المتفق/المدفوع/المتبقي + المتأخر + نص تذكير واتساب)، المساعد عبر وسيط المكتب من غير أي إعداد، منتقي تاريخ عربي بأرقام غربية، حقول الموكل الكاملة (الرقم القومي/العنوان/الإيميل)، حساب الموكل ظاهر في كل قضية، ورسايل فراغ أوضح."
 }
