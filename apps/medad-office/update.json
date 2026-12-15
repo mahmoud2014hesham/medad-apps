@@ -1,9 +1,9 @@
 {
-  "version_code": 2010,
-  "version_name": "0.5.5",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.5/medad-office-0.5.5-universal.apk",
-  "sha256": "3c151eb155870aa894eceefed745835f96a141d344db9cd84d715f82c1bdba5d",
-  "size_bytes": 89832923,
+  "version_code": 2011,
+  "version_name": "0.6.0",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.6.0/medad-office-0.6.0-universal.apk",
+  "sha256": "15948d44aec845ebcec2c9a2b8ec2680302934d573664c1689ae9738de27ccee",
+  "size_bytes": 90194035,
   "min_sdk": 24,
-  "notes_ar": "إصلاحات: استعادة النسخة الاحتياطية على جهاز تاني، منع التصدير قبل تسجيل اسم المكتب، تنبيهات بتصحى بعد ريستارت الموبايل، وأرقام غربية في كل الشاشات."
+  "notes_ar": "المالية والأتعاب: اتفاق أتعاب لكل موكل وقضية بتاريخ استحقاق، دفعات ومصروفات، شاشة الحسابات بفلتر وبحث عربي وتقرير شهري، إيصال PDF وكشف حساب، نص تذكير واتساب بزر نسخ، وسجل تدقيق بلا حذف صامت."
 }

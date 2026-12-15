@@ -2,21 +2,28 @@
   "app": "medad-office",
   "name": "MEDAD Office",
   "name_ar": "مِداد أوفيس",
-  "version": "0.5.5",
-  "tag": "medad-office-v0.5.5",
-  "released_at": "2026-12-15T10:15:54Z",
+  "version": "0.6.0",
+  "tag": "medad-office-v0.6.0",
+  "released_at": "2026-12-15T10:38:44Z",
   "package": "com.medad.office",
   "min_sdk": 24,
   "channel": "release",
   "apk": {
-    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.5.5/medad-office-0.5.5-universal.apk",
-    "file": "medad-office-0.5.5-universal.apk",
-    "size": 89832923,
-    "size_label": "85.7 MB",
-    "sha256": "3c151eb155870aa894eceefed745835f96a141d344db9cd84d715f82c1bdba5d"
+    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.6.0/medad-office-0.6.0-universal.apk",
+    "file": "medad-office-0.6.0-universal.apk",
+    "size": 90194035,
+    "size_label": "86.0 MB",
+    "sha256": "15948d44aec845ebcec2c9a2b8ec2680302934d573664c1689ae9738de27ccee"
   },
-  "notes": "إصلاحات: استعادة النسخة الاحتياطية على جهاز تاني، منع التصدير قبل تسجيل اسم المكتب، تنبيهات بتصحى بعد ريستارت الموبايل، شاشة تحديث ذاتي بتتحقق من البصمة، وأرقام غربية في كل الشاشات.",
+  "notes": "المالية والأتعاب: اتفاق أتعاب لكل موكل وقضية بتاريخ استحقاق، دفعات ومصروفات، شاشة الحسابات بفلتر وبحث عربي وتقرير شهري، إيصال PDF وكشف حساب، نص تذكير واتساب بزر نسخ، وسجل تدقيق بلا حذف صامت.",
   "changelog": [
+    {
+      "version": "0.6.0",
+      "released_at": "2026-12-15T10:38:44Z",
+      "size": 90194035,
+      "sha256": "15948d44aec845ebcec2c9a2b8ec2680302934d573664c1689ae9738de27ccee",
+      "notes": "المالية والأتعاب: اتفاق أتعاب لكل موكل وقضية بتاريخ استحقاق، دفعات ومصروفات، شاشة الحسابات بفلتر وبحث عربي وتقرير شهري، إيصال PDF وكشف حساب، نص تذكير واتساب بزر نسخ، وسجل تدقيق بلا حذف صامت."
+    },
     {
       "version": "0.5.5",
       "released_at": "2026-12-15T10:15:54Z",
