@@ -1,9 +1,9 @@
 {
-  "version_code": 2012,
-  "version_name": "0.7.0",
-  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.7.0/medad-office-0.7.0-universal.apk",
-  "sha256": "9549647e47404907f5355a4595af5413197d6fabfd3d6ff6fef974fc1d7cdabd",
-  "size_bytes": 90456739,
+  "version_code": 2013,
+  "version_name": "0.8.0",
+  "apk_url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.8.0/medad-office-0.8.0-universal.apk",
+  "sha256": "c616d2c744ac50b65259d59de7b687496fc366eb2924b01023f14f3467f605d4",
+  "size_bytes": 90456851,
   "min_sdk": 24,
-  "notes_ar": "المكتبة التشريعية كبيانات (شارة «قيد التحقق» على كل مادة، بحث عربي مطبَّع، استيراد بمصدر إجباري) والمساعد الذكي بجيمناي (إخفاء البيانات قبل الإرسال، شاشة تأكيد بالنص الخارج، ورفض الإجابة بدون مصدر)."
+  "notes_ar": "مراجعة قانونية كاملة لحاسبة المواعيد (استئناف المستعجل ١٥ يومًا، ميعاد المسافة م ١٦، الموطن في الخارج م ١٧، النقض ٦٠)، وعطلات ٢٠٢٦ مطابقة لصفحة رئاسة الجمهورية، وتحذير قبل مسح البيانات عند ١٠ محاولات، وتأكيد قبل أي مشاركة خارج التطبيق، وشاشة «قبل ما تبدأ»، والمساعد بموديل gemini-3.5-flash-lite مع تبديل تلقائي لو الموديل مش متاح."
 }

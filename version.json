@@ -1,13 +1,13 @@
 {
   "store": "medad-apps",
   "name": "متجر تطبيقات مِداد",
-  "updated_at": "2026-12-14T17:32:14Z",
+  "updated_at": "2026-12-15T15:30:00Z",
   "base_url": "https://mahmoud2014hesham.github.io/medad-apps/",
   "apps": [
     {
       "app": "medad-office",
       "name": "MEDAD Office",
-      "version": "0.2.1",
+      "version": "0.8.0",
       "status": "available",
       "channel": "trial",
       "manifest": "apps/medad-office/version.json"
