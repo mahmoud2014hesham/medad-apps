@@ -2,21 +2,28 @@
   "app": "medad-office",
   "name": "MEDAD Office",
   "name_ar": "مِداد أوفيس",
-  "version": "0.6.0",
-  "tag": "medad-office-v0.6.0",
-  "released_at": "2026-12-15T10:38:44Z",
+  "version": "0.7.0",
+  "tag": "medad-office-v0.7.0",
+  "released_at": "2026-12-15T11:00:00Z",
   "package": "com.medad.office",
   "min_sdk": 24,
   "channel": "release",
   "apk": {
-    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.6.0/medad-office-0.6.0-universal.apk",
-    "file": "medad-office-0.6.0-universal.apk",
-    "size": 90194035,
-    "size_label": "86.0 MB",
-    "sha256": "15948d44aec845ebcec2c9a2b8ec2680302934d573664c1689ae9738de27ccee"
+    "url": "https://github.com/mahmoud2014hesham/medad-apps/releases/download/medad-office-v0.7.0/medad-office-0.7.0-universal.apk",
+    "file": "medad-office-0.7.0-universal.apk",
+    "size": 90456739,
+    "size_label": "86.3 MB",
+    "sha256": "9549647e47404907f5355a4595af5413197d6fabfd3d6ff6fef974fc1d7cdabd"
   },
-  "notes": "المالية والأتعاب: اتفاق أتعاب لكل موكل وقضية بتاريخ استحقاق، دفعات ومصروفات، شاشة الحسابات بفلتر وبحث عربي وتقرير شهري، إيصال PDF وكشف حساب، نص تذكير واتساب بزر نسخ، وسجل تدقيق بلا حذف صامت.",
+  "notes": "المكتبة التشريعية كبيانات (شارة «قيد التحقق» على كل مادة، بحث عربي مطبَّع، استيراد بمصدر إجباري) والمساعد الذكي بجيمناي (إخفاء البيانات قبل الإرسال، شاشة تأكيد بالنص الخارج، ورفض الإجابة بدون مصدر).",
   "changelog": [
+    {
+      "version": "0.7.0",
+      "released_at": "2026-12-15T11:00:00Z",
+      "size": 90456739,
+      "sha256": "9549647e47404907f5355a4595af5413197d6fabfd3d6ff6fef974fc1d7cdabd",
+      "notes": "المكتبة التشريعية كبيانات (شارة «قيد التحقق» على كل مادة، بحث عربي مطبَّع، استيراد بمصدر إجباري) والمساعد الذكي بجيمناي (إخفاء البيانات قبل الإرسال، شاشة تأكيد بالنص الخارج، ورفض الإجابة بدون مصدر)."
+    },
     {
       "version": "0.6.0",
       "released_at": "2026-12-15T10:38:44Z",
